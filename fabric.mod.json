@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "phantomsminigames",
+  "version": "0.1.0",
+  "name": "Phantom's Minigames",
+  "environment": "client",
+  "entrypoints": { "client": ["cz.phantom.minigames.client.PhantomClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
